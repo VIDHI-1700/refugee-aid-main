@@ -1,0 +1,13 @@
+{
+  "name": "refugee-aid",
+  "version": "1.0.0",
+  "description": "Fullstack Refugee Aid Application - Frontend & Backend",
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd refugee_aid && npm run dev\" -c blue,magenta -n backend,frontend",
+    "start": "npm run dev",
+    "install:all": "cd backend && npm install && cd ../refugee_aid && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

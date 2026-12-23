@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "project_name": "DefendHER-WOMEN SAFETY APP",
+    "authors": "SALVIA DSOUZA ANCHAL TIWARI",
+    "institution": "Tilak Maharashtra Vidyapeeth, Pune",
+    "year": "[2023-2024]"
+  },
+  "abstract": "ABSTRACT... [full abstract text from PDF]... At its core, DefendHER is a guardian, ever-equipped to accompany women on their journeys...",
+  "sections": [
+    {
+      "title": "1. INTRODUCTION",
+      "content": [
+        "Women’s safety is a major concern... Statistics show that two out of three women have suffered trauma last year...",
+        "1.1 CONCEPT BRIEF..."
+      ]
+    },
+    {
+      "title": "2. OBJECTIVES",
+      "content": [
+        "The intent of the our Women's Safety App is to empower women... Inclusivity and accessibility, Empowerment through education, Intersectionality with cultural sensitivity."
+      ]
+    },
+    {
+      "title": "3. INSIGHTS AND DATA VISUALIZATION",
+      "content": [
+        "State-wise Statistics... Crime Against Women Under Indian Penal Code (IPC)..."
+      ]
+    },
+    {
+      "title": "4. TECHNOLOGICAL SPECIFICATIONS",
+      "content": [
+        "Software Requirement Specification... Android Studio, Java, Firebase Firestore..."
+      ]
+    }
+    // ... more sections: 5. SDLC, 6. SYSTEM DESIGN, 7. MODULES, etc.
+  ],
+  "tech_stack": [
+    "Front End: Android Studio, Java",
+    "Back End: Firebase",
+    "Database: Firebase Firestore",
+    "Software Requirements: Android Studio, Minimum Android Version 7.0"
+  ],
+  "features": [
+    "Emergency Contacts",
+    "SOS Alert (panic button, SMS alerts)",
+    "Real-time Location Tracking / GPS",
+    "Self-Defense Resources / Tips",
+    "Emergency Services Directory / Helplines"
+  ],
+  "stats": [
+    {
+      "percent": "31.4",
+      "description": "Cruelty by husband or relatives"
+    },
+    {
+      "percent": "19.2",
+      "description": "Kidnapping and abduction of women"
+    },
+    {
+      "percent": "18.7",
+      "description": "Assault on women with intent to outrage her modesty"
+    },
+    {
+      "percent": "7.1",
+      "description": "Rape"
+    }
+  ],
+  "diagrams": [
+    "Class Diagram",
+    "UseCase Diagram",
+    "Activity Diagram",
+    "Sequence Diagram",
+    "ER Diagram",
+    "DFD Diagram Level 0",
+    "DFD Diagram Level 1"
+  ]
+}
+
